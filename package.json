@@ -1,0 +1,14 @@
+{
+  "name": "electrozone-tally-connector",
+  "version": "1.0.0",
+  "description": "ElectroZone Tally Prime Connector",
+  "main": "connector.js",
+  "scripts": {
+    "start": "node connector.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "xml2js": "^0.6.2",
+    "node-cron": "^3.0.3"
+  }
+}

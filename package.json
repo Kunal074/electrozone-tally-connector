@@ -4,7 +4,7 @@
   "description": "ElectroZone Tally Prime Connector",
   "main": "connector.js",
   "scripts": {
-    "start": "node connector.js"
+    "start": "node connecter.js"
   },
   "dependencies": {
     "axios": "^1.6.0",

@@ -2,7 +2,7 @@
 
 ---
 
-**`README.txt`** banao:
+
 ```
 ⚡ ElectroZone Tally Connector — Setup Guide
 ============================================
@@ -26,7 +26,7 @@ SETUP:
    Help → Settings → Connectivity → TallyPrime Server → Enable
    Port: 9000
 
-TALLY MEIN PHONE NUMBER KAISE SAVE KAREIN:
+TALLY MEIN PHONE NUMBER 
 - Bill banate waqt Narration field mein customer ka
   10 digit phone number likho
 - Example: "Customer: 9876543210"
